@@ -5,8 +5,13 @@ function App() {
   const [title, setTitle] = useState("");
   const [genre, setGenre] = useState("");
 
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    console.log(`tytul: ${title}; rodzaj: ${genre}`);
+  }
+
   return (
-    <form>
+    <form onSubmit={handleSubmit}>
       <div className='form-group'>
         <label htmlFor="movieTitle">Tytuł filmu</label>
         <input
@@ -32,6 +37,10 @@ function App() {
             <option value="4">Horror</option>
           </select>
         </div>
+
+        <button type="submit" className="btn btn-primary">
+          Dodaj
+        </button>
       </div>
     </form>
   )
