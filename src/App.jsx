@@ -3,6 +3,7 @@ import { useState } from 'react';
 
 function App() {
   const [title, setTitle] = useState("");
+  const [genre, setGenre] = useState("");
 
   return (
     <form>
@@ -15,6 +16,22 @@ function App() {
           value={title}
           onChange={(e) => setTitle(e.target.value)}
         />
+
+        <div className="form-group">
+          <label htmlFor="movieGenre">Rodzaj</label>
+          <select
+            className="form-control"
+            id="movieGenre"
+            value={genre}
+            onChange={(e) => setGenre(e.target.value)}
+          >
+            <option value=""></option>
+            <option value="1">Komedia</option>
+            <option value="2">Obyczajowy</option>
+            <option value="3">Sensacyjny</option>
+            <option value="4">Horror</option>
+          </select>
+        </div>
       </div>
     </form>
   )
