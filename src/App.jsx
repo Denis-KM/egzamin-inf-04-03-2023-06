@@ -11,9 +11,9 @@ function App() {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <div className='form-group'>
-        <label htmlFor="movieTitle">Tytuł filmu</label>
+    <form onSubmit={handleSubmit} className="p-4">
+      <div className='form-group mt-3'>
+        <label htmlFor="movieTitle" className="float-start">Tytuł filmu</label>
         <input
           type="text"
           className="form-control"
@@ -22,8 +22,8 @@ function App() {
           onChange={(e) => setTitle(e.target.value)}
         />
 
-        <div className="form-group">
-          <label htmlFor="movieGenre">Rodzaj</label>
+        <div className="form-group mt-3">
+          <label htmlFor="movieGenre" className="float-start">Rodzaj</label>
           <select
             className="form-control"
             id="movieGenre"
@@ -38,7 +38,7 @@ function App() {
           </select>
         </div>
 
-        <button type="submit" className="btn btn-primary">
+        <button type="submit" className="btn btn-primary mt-3 float-start">
           Dodaj
         </button>
       </div>
